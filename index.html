@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#4b6658">
+  <title>Finals Practice | Human Biology</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="snowfall" aria-hidden="true">
+    <span>❄</span><span>❅</span><span>❄</span><span>❅</span>
+    <span>❄</span><span>❅</span><span>❄</span><span>❅</span>
+    <span>❅</span><span>❄</span><span>❅</span><span>❄</span>
+    <span>❅</span><span>❄</span><span>❅</span><span>❄</span>
+  </div>
+  <button class="web-swing" type="button" aria-label="Replay Spider-Man animation">
+    <span class="web-swing__legs"></span>
+    <span class="web-swing__body"></span>
+    <span class="web-swing__mask"></span>
+  </button>
+  <main>
+    <header>
+      <p class="subject">Human Biology</p>
+      <h1>Finals Practice</h1>
+    </header>
+
+    <section class="stats" aria-labelledby="stats-title">
+      <h2 id="stats-title">Practice stats</h2>
+      <dl class="stats-grid">
+        <div><dt>Answered</dt><dd id="stats-answered">0</dd></div>
+        <div><dt>Correct</dt><dd id="stats-correct">0</dd></div>
+        <div><dt>Wrong</dt><dd id="stats-wrong">0</dd></div>
+        <div><dt>Accuracy</dt><dd id="stats-accuracy">0%</dd></div>
+      </dl>
+      <p id="stats-storage-message" role="status" hidden>Stats are available for this visit. Browser storage is unavailable.</p>
+    </section>
+
+    <section id="home" aria-labelledby="home-title">
+      <h2 id="home-title" tabindex="-1">Choose a quiz</h2>
+      <div class="quiz-list">
+        <button class="quiz-card" id="random" type="button">
+          <strong>Randomized Quiz</strong>
+        </button>
+        <button class="quiz-card" id="tissues" type="button">
+          <strong>S-13 · Tissues</strong>
+        </button>
+        <button class="quiz-card" id="nervous" type="button">
+          <strong>S-14 · Nervous System</strong>
+        </button>
+        <button class="quiz-card" id="endocrine" type="button">
+          <strong>S-15 · Endocrine/Hormones</strong>
+        </button>
+        <button class="quiz-card" id="skin" type="button">
+          <strong>S-16 · Skin</strong>
+        </button>
+        <button class="quiz-card" id="musculoskeletal" type="button">
+          <strong>S-17 · Musculoskeletal System</strong>
+        </button>
+        <button class="quiz-card" id="respiratory" type="button">
+          <strong>S-18 · Respiratory/Breathing</strong>
+        </button>
+        <button class="quiz-card" id="blood" type="button">
+          <strong>S-19 · Blood</strong>
+        </button>
+        <button class="quiz-card" id="pressure" type="button">
+          <strong>S-20 · Blood Pressure</strong>
+        </button>
+        <button class="quiz-card" id="heart" type="button">
+          <strong>S-21 · Heart</strong>
+        </button>
+        <button class="quiz-card" id="digestion" type="button">
+          <strong>S-22 · Digestion</strong>
+        </button>
+        <button class="quiz-card" id="excretory" type="button">
+          <strong>S-23 · Excretory System</strong>
+        </button>
+        <button class="quiz-card" id="maleReproduction" type="button">
+          <strong>S-24 · Male Reproductive System</strong>
+        </button>
+        <button class="quiz-card" id="womanReproduction" type="button">
+          <strong>S-25 · Woman Reproductive System</strong>
+        </button>
+        <button class="quiz-card" id="sexuallyTransmitted" type="button">
+          <strong>S-26 · Sexually Transmitted Diseases</strong>
+        </button>
+      </div>
+    </section>
+
+    <section id="random-setup" class="panel" aria-labelledby="random-setup-title" hidden>
+      <button id="random-back" class="secondary" type="button">All quizzes</button>
+      <h2 id="random-setup-title" tabindex="-1">How many questions?</h2>
+      <div class="quiz-lengths">
+        <button type="button" data-question-count="10">10 questions</button>
+        <button type="button" data-question-count="25">25 questions</button>
+        <button type="button" data-question-count="50">50 questions</button>
+      </div>
+    </section>
+
+    <section id="quiz" class="panel" aria-labelledby="quiz-title" hidden>
+      <button id="back" class="secondary" type="button">All quizzes</button>
+      <h2 id="quiz-title"></h2>
+      <div id="round">
+        <label id="progress-label" for="progress"></label>
+        <progress id="progress"></progress>
+        <h3 id="prompt" tabindex="-1"></h3>
+        <div id="answers" role="group" aria-labelledby="prompt"></div>
+        <p id="feedback" role="status"></p>
+        <p id="streak-message" role="status"></p>
+        <button id="next" type="button" hidden>Next question</button>
+      </div>
+      <div id="results" hidden>
+        <h3 id="score" tabindex="-1"></h3>
+        <p id="score-detail"></p>
+        <p>Be proud of yourself, loser.</p>
+        <button id="retry" type="button">Try again</button>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
