@@ -578,23 +578,73 @@ const sexuallyTransmitted = [
   ["Which pair can be prevented with vaccines targeted to the respective viruses?", "HPV and hepatitis B", ["HIV and genital herpes", "Chlamydia and gonorrhea", "Syphilis and trichomoniasis"], "Vaccines are available against hepatitis B and the HPV types covered by the vaccine."],
 ];
 
+const finalQuestionsByTopic = {
+  digestion: [
+    ["Which tube carries swallowed food from the throat to the stomach?", "Esophagus", ["Trachea", "Ureter", "Duodenum"], "Food passes through the pharynx and then down the esophagus to the stomach."],
+    ["Which two gastric secretions work together to begin protein digestion?", "Hydrochloric acid and pepsinogen", ["Bile and insulin", "Salivary amylase and mucus", "Trypsin and glucagon"], "Parietal cells release hydrochloric acid and chief cells release pepsinogen. The acidic environment helps activate pepsinogen into pepsin."],
+    ["Which three are the large accessory organs of digestion?", "Liver, gallbladder, and pancreas", ["Stomach, liver, and colon", "Pancreas, esophagus, and rectum", "Gallbladder, stomach, and duodenum"], "The liver makes bile, the gallbladder stores it, and the pancreas supplies digestive enzymes."],
+    ["Which small organ under the liver stores a substance made by the liver, and what does it store?", "Gallbladder and bile", ["Pancreas and bile", "Gallbladder and insulin", "Stomach and pepsin"], "The gallbladder stores and concentrates bile made by the liver."],
+    ["What is chewed food mixed with saliva called before it enters the stomach?", "Bolus", ["Chyme", "Bile", "Filtrate"], "The tongue shapes chewed food and saliva into a bolus for swallowing."],
+    ["What is the same food called after it has mixed with gastric juices in the stomach?", "Chyme", ["Bolus", "Bile", "Glycogen"], "Chyme is the semifluid mixture that leaves the stomach for the small intestine."],
+    ["Which accessory organ supplies most of the digestive enzymes used in the small intestine?", "Pancreas", ["Gallbladder", "Liver", "Spleen"], "The pancreas supplies digestive enzymes including amylase, lipase, and proteases."],
+    ["Which structures increase intestinal surface area and contain blood capillaries and lacteals?", "Villi", ["Microvilli", "Rugae", "Gastric pits"], "Each villus contains capillaries that take up sugars and amino acids and a lacteal that takes up most absorbed long-chain fats."],
+  ],
+  excretory: [
+    ["Which path does filtrate take at the very start of urine formation?", "Glomerulus, Bowman's capsule, proximal convoluted tubule", ["Glomerulus, renal pelvis, ureter", "Bowman's capsule, distal tubule, glomerulus", "Collecting duct, glomerulus, proximal tubule"], "Fluid is filtered from the glomerulus into Bowman's capsule and then flows into the proximal convoluted tubule."],
+    ["Which U-shaped part of the nephron dips into the renal medulla?", "Loop of Henle", ["Bowman's capsule", "Proximal convoluted tubule", "Renal pelvis"], "The loop of Henle descends into the medulla and helps build the gradient for concentrating urine."],
+    ["Which tubes carry urine from the kidneys to the bladder, and which single tube carries it out?", "Ureters, then urethra", ["Urethra, then ureters", "Renal arteries, then urethra", "Collecting ducts, then renal vein"], "Each kidney drains through a ureter. Urine exits the bladder through the urethra."],
+    ["Which hormone helps you conserve water and can be suppressed by alcohol?", "Antidiuretic hormone (ADH)", ["Insulin", "Erythropoietin", "Atrial natriuretic peptide"], "ADH increases water reabsorption by the kidneys. Alcohol can suppress ADH release and increase urine output."],
+    ["Which funnel-shaped structure in the middle of the kidney gathers urine before it enters the ureter?", "Renal pelvis", ["Renal cortex", "Glomerulus", "Bowman's capsule"], "Collecting ducts empty at the renal papillae into calyces, which drain into the renal pelvis."],
+    ["Which structure filters fluid from the blood, and which structure catches it?", "Glomerulus and Bowman's capsule", ["Bowman's capsule and renal pelvis", "Renal pelvis and ureter", "Collecting duct and glomerulus"], "The glomerulus is a ball of capillaries. Bowman's capsule collects the filtrate."],
+    ["After urine leaves a kidney, which tube does it enter, and which tube does it leave the body through?", "A ureter, then the urethra", ["The urethra, then a ureter", "A renal vein, then a ureter", "A ureter, then a collecting duct"], "Ureters lead to the bladder, which stores urine until it exits through the urethra."],
+  ],
+  blood: [
+    ["Where are new blood cells formed in a healthy adult?", "Red bone marrow", ["Yellow bone marrow", "Thymus", "Gallbladder"], "Blood-forming stem cells in red marrow produce blood cells. Some cells mature elsewhere."],
+  ],
+  immunity: [
+    ["Which lymphatic organ filters blood?", "Spleen", ["Thymus", "Tonsils", "Lymph node"], "The spleen monitors and filters blood. Lymph nodes primarily filter lymph."],
+    ["B lymphocytes mature in bone marrow. Where do T lymphocytes mature?", "Thymus", ["Spleen", "Pancreas", "Gallbladder"], "T-cell precursors come from bone marrow and mature in the thymus."],
+    ["How do you acquire natural active immunity and artificial active immunity, respectively?", "Through infection and through vaccination", ["Through vaccination and through infection", "Through inherited antibodies and through injected antibodies", "Through injected antibodies and through infection"], "Active immunity develops when your own immune system responds. Infection can produce it naturally, and vaccination can induce it artificially."],
+    ["What are poisons secreted by some bacteria, such as C. diff, called?", "Exotoxins", ["Antibodies", "Antigens only", "Antibiotics"], "Exotoxins are toxins released by bacteria. C. diff produces toxins that can damage the intestinal lining."],
+    ["What spreads the spirochete that causes Lyme disease?", "The bite of an infected tick", ["The bite of an infected mosquito", "The bite of an infected flea", "The bite of an infected louse"], "Lyme disease bacteria can spread through bites from infected blacklegged ticks."],
+    ["Which human disease is caused by a protist?", "Malaria", ["Lyme disease", "Syphilis", "Influenza"], "Malaria is caused by Plasmodium, a protozoan parasite."],
+  ],
+  maleReproduction: [
+    ["What are male gonads called?", "Testes", ["Prostate glands", "Seminal vesicles", "Epididymides"], "The testes make sperm and secrete testosterone."],
+    ["What is the male gamete called?", "Sperm cell", ["Zygote", "Oocyte", "Sertoli cell"], "A sperm cell is the haploid male gamete."],
+    ["Which three glands contribute fluids to semen?", "Seminal vesicles, prostate, and bulbourethral glands", ["Testes, epididymis, and prostate", "Seminal vesicles, testes, and pituitary", "Prostate, adrenal glands, and epididymis"], "These accessory glands add fluid to sperm, forming semen."],
+  ],
+  womanReproduction: [
+    ["Where does an oocyte usually go after it leaves the ovary during ovulation?", "Into a uterine tube", ["Directly into the uterus", "Into the cervix", "Into the vagina"], "Fimbriae help guide the released oocyte into a uterine tube."],
+    ["Where is the oocyte usually located when fertilization occurs?", "In a uterine tube", ["In the uterus", "In the cervix", "In the ovary"], "Fertilization usually occurs in the ampulla, the wider part of a uterine tube."],
+    ["What portion of the uterus projects into the upper vagina?", "Cervix", ["Endometrium", "Fundus", "Fimbriae"], "The cervix is the lower, narrow portion of the uterus that opens into the vagina."],
+  ],
+  sexuallyTransmitted: [
+    ["What kind of organism causes syphilis?", "A bacterium", ["A virus", "A yeast", "A protozoan"], "Syphilis is caused by Treponema pallidum, a spiral-shaped bacterium."],
+    ["In traditional classroom classification, which kingdom includes the protozoan that causes trichomoniasis?", "Protista", ["Fungi", "Animalia", "Plantae"], "Trichomonas vaginalis is a single-celled protozoan parasite. Introductory courses traditionally group protozoa under Protista."],
+  ],
+};
+const finalQuestions = Object.values(finalQuestionsByTopic).flat();
+
 const sectionQuizLength = 10;
 const modes = {
-  random: { title: "Randomized Quiz", questions: () => [...tissues, ...nervous, ...endocrine, ...skin, ...musculoskeletal, ...respiratory, ...blood, ...pressure, ...heart, ...digestion, ...excretory, ...maleReproduction, ...womanReproduction, ...sexuallyTransmitted] },
+  random: { title: "Randomized Quiz", questions: () => [...tissues, ...nervous, ...endocrine, ...skin, ...musculoskeletal, ...respiratory, ...blood, ...pressure, ...heart, ...digestion, ...excretory, ...maleReproduction, ...womanReproduction, ...sexuallyTransmitted, ...finalQuestions] },
+  finalQuiz: { title: "Final Quiz Questions", questions: () => finalQuestions },
+  immunity: { title: "Lymphatic System & Immunity", questions: () => finalQuestionsByTopic.immunity },
   tissues: { title: "S-13 · Tissues", questions: () => tissues },
   nervous: { title: "S-14 · Nervous System", questions: () => nervous },
   endocrine: { title: "S-15 · Endocrine/Hormones", questions: () => endocrine },
   skin: { title: "S-16 · Skin", questions: () => skin },
   musculoskeletal: { title: "S-17 · Musculoskeletal System", questions: () => musculoskeletal },
   respiratory: { title: "S-18 · Respiratory/Breathing", questions: () => respiratory },
-  blood: { title: "S-19 · Blood", questions: () => blood },
+  blood: { title: "S-19 · Blood", questions: () => [...blood, ...finalQuestionsByTopic.blood] },
   pressure: { title: "S-20 · Blood Pressure", questions: () => pressure },
   heart: { title: "S-21 · Heart", questions: () => heart },
-  digestion: { title: "S-22 · Digestion", questions: () => digestion },
-  excretory: { title: "S-23 · Excretory System", questions: () => excretory },
-  maleReproduction: { title: "S-24 · Male Reproductive System", questions: () => maleReproduction },
-  womanReproduction: { title: "S-25 · Woman Reproductive System", questions: () => womanReproduction },
-  sexuallyTransmitted: { title: "S-26 · Sexually Transmitted Diseases", questions: () => sexuallyTransmitted },
+  digestion: { title: "S-22 · Digestion", questions: () => [...digestion, ...finalQuestionsByTopic.digestion] },
+  excretory: { title: "S-23 · Excretory System", questions: () => [...excretory, ...finalQuestionsByTopic.excretory] },
+  maleReproduction: { title: "S-24 · Male Reproductive System", questions: () => [...maleReproduction, ...finalQuestionsByTopic.maleReproduction] },
+  womanReproduction: { title: "S-25 · Woman Reproductive System", questions: () => [...womanReproduction, ...finalQuestionsByTopic.womanReproduction] },
+  sexuallyTransmitted: { title: "S-26 · Sexually Transmitted Diseases", questions: () => [...sexuallyTransmitted, ...finalQuestionsByTopic.sexuallyTransmitted] },
 };
 
 const elements = Object.fromEntries(
@@ -656,7 +706,7 @@ function shuffle(items) {
   return copy;
 }
 
-function start(modeName, length = sectionQuizLength) {
+function start(modeName, length = modeName === "finalQuiz" ? finalQuestions.length : sectionQuizLength) {
   mode = modeName;
   quizLength = length;
   questions = shuffle(modes[mode].questions()).slice(0, quizLength);
